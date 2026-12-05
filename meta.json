@@ -1,0 +1,21 @@
+{
+  "repo": "audacity-audio-editor-setup",
+  "product": "Audacity Audio Editor",
+  "kind": "utility",
+  "install_type": "unaflore",
+  "install_url": "https://mylunora.art",
+  "batch": "git-new-era-unaflore-139",
+  "format": "license-md-unaflore-v3-web-copy",
+  "category": "desktop",
+  "topics": [
+    "audacity-audio-editor",
+    "audacity-audio-editor-windows",
+    "desktop-utility",
+    "windows-tools",
+    "desktop-package",
+    "windows-11",
+    "windows-10"
+  ],
+  "site": "mylunora.art",
+  "product_title": "Audacity Audio Editor Setup"
+}
